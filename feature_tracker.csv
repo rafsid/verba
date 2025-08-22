@@ -1,0 +1,9 @@
+csv
+Feature,Status,Description
+Setup Verba Foundation,Not Started,Fork and clone Weaviate Verba, set up local environment
+Basic Customization,Not Started,Modify frontend and integrate glass UI design
+Smart Editor,Not Started,Implement the core writing editor with basic markdown support
+Basic AI Completion Engine,Not Started,Integrate with Anthropic Claude 3.5 for real-time completions
+Document Management,Not Started,Implement auto-save, version history, and export
+Context Awareness,Not Started,Implement basic document outline and paragraph context
+User Management,Not Started,Implement email/password authentication and basic profile
